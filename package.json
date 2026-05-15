@@ -1,0 +1,28 @@
+{
+  "name": "@mrexodia/xai-pi-provider",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-provider",
+    "xai",
+    "grok"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "pi": {
+    "extensions": [
+      "./xai.ts"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrexodia/xai-pi-provider.git"
+  }
+}
